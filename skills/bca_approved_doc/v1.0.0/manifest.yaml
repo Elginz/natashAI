@@ -1,0 +1,18 @@
+skill_id: bca_approved_doc
+version: "1.0.0"
+agency: BCA
+code_name: Approved Document - Acceptable Solutions
+edition: "V7.06 (2025)"
+amendment_batches:
+  - batch: "v7.06"
+    grace_period_start: "2025-01-01"
+    mandatory_effective_from: "2025-07-01"
+    notes: "BCA Approved Document Acceptable Solutions Sections C, E, G, and H."
+required_project_context:
+  - purpose_group
+  - is_new_erection
+  - target_submission_date
+ids_file: "rules.ids"
+clauses_file: "clauses.jsonl"
+tables_dir: "tables"
+checkers_dir: "checkers"

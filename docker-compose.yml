@@ -1,0 +1,16 @@
+services:
+  natashai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: natashai:latest
+    container_name: natashai-studio
+    ports:
+      - "8785:8785"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - NATASHAI_DEFAULT_MODEL=${NATASHAI_DEFAULT_MODEL:-gemini-4-carbon}
+      - NATASHAI_OFFLINE=${NATASHAI_OFFLINE:-0}
+    restart: unless-stopped

@@ -1,0 +1,42 @@
+{
+  "table_id": "BCA-ACC2025-TABLE-5",
+  "title": "BCA Code on Accessibility 2025 Table 5: Ramp Gradients and Maximum Horizontal Runs",
+  "min_ramp_width_mm": 1200.0,
+  "min_landing_length_mm": 1500.0,
+  "steepest_allowed_ratio": 12.0,
+  "gradient_tiers": [
+    {
+      "label": "1:12 to gentler than 1:14",
+      "min_ratio": 12.0,
+      "max_ratio_exclusive": 14.0,
+      "max_horizontal_run_mm": 9000.0,
+      "max_rise_mm": 750.0
+    },
+    {
+      "label": "1:14 to gentler than 1:15",
+      "min_ratio": 14.0,
+      "max_ratio_exclusive": 15.0,
+      "max_horizontal_run_mm": 11000.0,
+      "max_rise_mm": 785.0
+    },
+    {
+      "label": "1:15 to gentler than 1:20",
+      "min_ratio": 15.0,
+      "max_ratio_exclusive": 20.0,
+      "max_horizontal_run_mm": 12000.0,
+      "max_rise_mm": 800.0
+    },
+    {
+      "label": "1:20 or gentler",
+      "min_ratio": 20.0,
+      "max_ratio_exclusive": 1000.0,
+      "max_horizontal_run_mm": 999999.0,
+      "max_rise_mm": 999999.0
+    }
+  ],
+  "kerb_ramp": {
+    "max_rise_mm": 175.0,
+    "steepest_allowed_ratio": 10.0,
+    "min_width_mm": 900.0
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS"
+     xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <info>
+    <title>SG BCA Code on Accessibility 2025 Baseline</title>
+    <version>1.0.0</version>
+    <author>compliance@natashai.local</author>
+  </info>
+  <specifications>
+    <specification name="Accessible Route Doors Must Declare OverallWidth" ifcVersion="IFC4">
+      <applicability minOccurs="0" maxOccurs="unbounded">
+        <entity>
+          <name><simpleValue>IFCDOOR</simpleValue></name>
+        </entity>
+      </applicability>
+      <requirements>
+        <attribute cardinality="required">
+          <name><simpleValue>OverallWidth</simpleValue></name>
+        </attribute>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

@@ -1,0 +1,28 @@
+{
+  "table_id": "BCA-AD-CEGH",
+  "title": "BCA Approved Document Sections C, E, G, and H Thresholds",
+  "min_headroom_mm": 2000.0,
+  "max_riser_height_mm": 175.0,
+  "min_tread_by_category_mm": {
+    "residential_internal": 225.0,
+    "industrial": 250.0,
+    "general": 275.0
+  },
+  "max_step_uniformity_variance_mm": 5.0,
+  "tapered_tread_measurement_offset_mm": 500.0,
+  "natural_ventilation": {
+    "min_effective_openable_ratio": 0.05,
+    "min_casement_angle_deg": 30.0,
+    "fixed_louver_efficiency": 0.50,
+    "sliding_window_efficiency": 0.50,
+    "max_room_depth_mm": 12000.0
+  },
+  "safety_barriers": {
+    "standard_min_height_mm": 1000.0,
+    "window_sill_min_height_mm": 900.0,
+    "fixed_seating_gallery_min_height_mm": 900.0,
+    "stair_flight_min_height_mm": 900.0,
+    "max_gap_sphere_mm": 100.0,
+    "drop_height_trigger_mm": 1000.0
+  }
+}

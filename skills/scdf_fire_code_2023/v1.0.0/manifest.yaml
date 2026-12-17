@@ -1,0 +1,27 @@
+skill_id: scdf_fire_code_2023
+version: "1.0.0"
+agency: SCDF
+code_name: Code of Practice for Fire Precautions in Buildings
+edition: "2023"
+amendment_batches:
+  - batch: "4th_batch"
+    grace_period_start: "2025-09-01"
+    mandatory_effective_from: "2026-03-01"
+    notes: "4th Batch amendments to Fire Code 2023."
+  - batch: "5th_batch"
+    grace_period_start: "2026-03-02"
+    mandatory_effective_from: "2026-09-02"
+    notes: "5th Batch amendments to Fire Code 2023."
+  - batch: "6th_batch"
+    grace_period_start: "2026-09-01"
+    mandatory_effective_from: "2027-03-01"
+    notes: "Includes relaxations for open-sided linkways and open-air communal sky terraces."
+required_project_context:
+  - purpose_group
+  - is_sprinklered
+  - is_new_erection
+  - target_submission_date
+ids_file: "rules.ids"
+clauses_file: "clauses.jsonl"
+tables_dir: "tables"
+checkers_dir: "checkers"

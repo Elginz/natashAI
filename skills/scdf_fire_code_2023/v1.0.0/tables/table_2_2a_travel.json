@@ -1,0 +1,89 @@
+{
+  "table_id": "FC2023-TABLE-2.2A",
+  "title": "SCDF Fire Code 2023 Table 2.2A: Determination of Exit Requirements",
+  "wall_offset_mm": 400.0,
+  "direct_distance_factor": 0.6667,
+  "intermediate_handrail_trigger_mm": 2000.0,
+  "purpose_groups": {
+    "PG_I": {
+      "label": "Purpose Group I (Small Residential)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 45.0,
+      "two_way_sprinklered_m": 60.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1000.0,
+      "min_exit_stair_width_mm": 900.0
+    },
+    "PG_II": {
+      "label": "Purpose Group II (Other Residential)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 30.0,
+      "two_way_unsprinklered_m": 45.0,
+      "two_way_sprinklered_m": 75.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_III": {
+      "label": "Purpose Group III (Institutional)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 30.0,
+      "two_way_sprinklered_m": 45.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_IV": {
+      "label": "Purpose Group IV (Office)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 30.0,
+      "two_way_unsprinklered_m": 45.0,
+      "two_way_sprinklered_m": 75.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_V": {
+      "label": "Purpose Group V (Shop)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 45.0,
+      "two_way_sprinklered_m": 60.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_VI": {
+      "label": "Purpose Group VI (Factory)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 30.0,
+      "two_way_sprinklered_m": 60.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_VII": {
+      "label": "Purpose Group VII (Place of Public Resort)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 45.0,
+      "two_way_sprinklered_m": 60.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    },
+    "PG_VIII": {
+      "label": "Purpose Group VIII (Storage)",
+      "one_way_unsprinklered_m": 15.0,
+      "one_way_sprinklered_m": 25.0,
+      "two_way_unsprinklered_m": 30.0,
+      "two_way_sprinklered_m": 60.0,
+      "min_exit_door_clear_width_mm": 850.0,
+      "min_corridor_width_mm": 1200.0,
+      "min_exit_stair_width_mm": 1000.0
+    }
+  }
+}

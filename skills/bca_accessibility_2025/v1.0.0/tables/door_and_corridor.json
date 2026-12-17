@@ -1,0 +1,14 @@
+{
+  "table_id": "BCA-ACC2025-DOORS-CORRIDORS",
+  "title": "BCA Code on Accessibility 2025 Doors, Corridors, Scupper Drains, and Accessible Washroom",
+  "min_accessible_door_clear_width_mm": 850.0,
+  "min_pull_side_latch_clearance_mm": 600.0,
+  "min_push_side_latch_clearance_mm": 300.0,
+  "max_door_opening_force_n": 30.0,
+  "min_corridor_width_mm": 1500.0,
+  "recommended_two_wheelchair_corridor_width_mm": 1800.0,
+  "scupper_drain_max_width_mm": 150.0,
+  "scupper_drain_max_depth_mm": 50.0,
+  "accessible_washroom_min_clear_width_mm": 1750.0,
+  "accessible_washroom_min_clear_length_mm": 1750.0
+}

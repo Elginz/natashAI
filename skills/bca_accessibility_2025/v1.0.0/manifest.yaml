@@ -1,0 +1,18 @@
+skill_id: bca_accessibility_2025
+version: "1.0.0"
+agency: BCA
+code_name: Code on Accessibility in the Built Environment
+edition: "2025"
+amendment_batches:
+  - batch: "2025_edition"
+    grace_period_start: "2025-05-01"
+    mandatory_effective_from: "2025-11-01"
+    notes: "BCA Code on Accessibility in the Built Environment 2025 mandatory from 1 Nov 2025."
+required_project_context:
+  - purpose_group
+  - is_new_erection
+  - target_submission_date
+ids_file: "rules.ids"
+clauses_file: "clauses.jsonl"
+tables_dir: "tables"
+checkers_dir: "checkers"
